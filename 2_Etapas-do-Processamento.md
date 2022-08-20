@@ -28,7 +28,7 @@
 	- Capacidade de produzir um maior número de quadros em um determinado intervalo de tempo;
 	- Permite o registro do movimento das estruturas;
 
-* _**Resolução da Intensidade / contraste:**_
+* _**Resolução de Intensidade / contraste / Radiométrica:**_
 	- É a menor variação discernível de nível (Grau) de intensidade em uma imagem (Intervalo de níveis de cinza)
 		+ 8 bits = 0 - 255
 		+ 16 bits = 0 - 65535
